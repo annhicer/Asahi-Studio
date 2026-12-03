@@ -115,7 +115,7 @@ function StructuredData({ locale }: { locale: string }) {
         ? "Estudio de diseño y desarrollo web en México. Landing pages de alta conversión, e-commerce escalable y automatizaciones con inteligencia artificial."
         : "A web design and development studio in Mexico. High-conversion landing pages, scalable e-commerce and AI-driven automations.",
     email: "asahizv@gmail.com",
-    priceRange: "$120 - $1,000+ USD",
+    priceRange: "$250 - $750+ USD",
     address: {
       "@type": "PostalAddress",
       addressLocality: "Ciudad de México",
@@ -133,7 +133,7 @@ function StructuredData({ locale }: { locale: string }) {
             ? "Landing page profesional enfocada en una oferta, entrega en 3 a 5 días hábiles."
             : "Professional single-offer landing page, delivered in 3 to 5 business days.",
         priceCurrency: "USD",
-        price: "120",
+        price: "250",
       },
       {
         "@type": "Offer",
@@ -143,7 +143,7 @@ function StructuredData({ locale }: { locale: string }) {
             ? "Landing page con casos de éxito, FAQs, test A/B e integración con email marketing."
             : "Landing page with case studies, FAQs, A/B testing and email marketing integration.",
         priceCurrency: "USD",
-        price: "300",
+        price: "350",
       },
       {
         "@type": "Offer",
@@ -153,7 +153,7 @@ function StructuredData({ locale }: { locale: string }) {
             ? "Desarrollo en Next.js con APIs, bases de datos, pagos, IA y automatizaciones avanzadas."
             : "Next.js development with APIs, databases, payments, AI and advanced automations.",
         priceCurrency: "USD",
-        price: "500",
+        price: "750",
       },
     ],
   };

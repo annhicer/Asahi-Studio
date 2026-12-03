@@ -21,6 +21,7 @@ export function Pricing() {
     name: t(`plans.${key}.name`),
     desc: t(`plans.${key}.desc`),
     price: t(`plans.${key}.price`),
+    priceMxn: t(`plans.${key}.priceMxn`),
     cta: t(`plans.${key}.cta`),
     featured: FEATURED[key],
     features: t.raw(`plans.${key}.features`) as string[],
@@ -77,13 +78,22 @@ export function Pricing() {
                 {p.desc}
               </p>
 
-              <div className="mt-8 flex items-baseline gap-2">
-                <span className="font-display text-5xl tracking-tight md:text-6xl">{p.price}</span>
-                <span
-                  className={`font-mono text-xs ${p.featured ? "text-background/60" : "text-muted-foreground"}`}
+              <div className="mt-8">
+                <div className="flex items-baseline gap-2">
+                  <span className="font-display text-5xl tracking-tight md:text-6xl">
+                    {p.price}
+                  </span>
+                  <span
+                    className={`font-mono text-xs ${p.featured ? "text-background/60" : "text-muted-foreground"}`}
+                  >
+                    {t("currency")}
+                  </span>
+                </div>
+                <p
+                  className={`mt-1.5 font-mono text-[11px] ${p.featured ? "text-background/55" : "text-muted-foreground"}`}
                 >
-                  {t("currency")}
-                </span>
+                  ({p.priceMxn})
+                </p>
               </div>
 
               <ul className="mt-8 space-y-3 text-sm">

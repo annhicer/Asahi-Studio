@@ -9,7 +9,7 @@
     "twitterDescription": "Landing pages que convierten, e-commerce y automatizaciones con IA. Diseño estratégico hecho en México.",
     "ogImageAlt": "Asahi Studio — Diseño y desarrollo web premium en México",
     "noscriptTitle": "Asahi Studio — Diseño y Desarrollo Web en México",
-    "noscriptBody": "Creamos landing pages de alta conversión, e-commerce en Shopify y Next.js, y automatizaciones con IA. Entrega desde 3 días hábiles. Paquetes desde $120 USD.",
+    "noscriptBody": "Creamos landing pages de alta conversión, e-commerce en Shopify y Next.js, y automatizaciones con IA. Entrega desde 3 días hábiles. Paquetes desde $250 USD.",
     "noscriptContact": "Escríbenos"
   },
   "notFound": {
@@ -215,7 +215,8 @@
         "jp": "速",
         "name": "Landing Express",
         "desc": "Para campañas puntuales o un lanzamiento que no puede esperar.",
-        "price": "$120 – 200",
+        "price": "$250 – 350",
+        "priceMxn": "~$5,000 – $7,000 MXN",
         "cta": "Empezar con Landing Express",
         "features": [
           "1 landing page profesional enfocada en una oferta",
@@ -234,7 +235,8 @@
         "jp": "成",
         "name": "Growth",
         "desc": "Para negocios que ya invierten en ads y necesitan exprimir resultados.",
-        "price": "$300 – 500",
+        "price": "$350 – 750",
+        "priceMxn": "~$7,000 – $15,000 MXN",
         "cta": "Empezar con Growth",
         "features": [
           "Todo lo del paquete Landing Express",
@@ -250,7 +252,8 @@
         "jp": "創",
         "name": "Pro · SaaS & Apps",
         "desc": "Membresías, dashboards y proyectos complejos que necesitan ingeniería seria.",
-        "price": "$500 – 1,000+",
+        "price": "$750+",
+        "priceMxn": "~$15,000+ MXN",
         "cta": "Empezar con Pro",
         "features": [
           "Landing + vista interna clave (dashboard, onboarding)",
@@ -273,8 +276,8 @@
     "items": [
       {
         "q": "¿Cuánto cuesta una landing page?",
-        "keywords": ["precio", "costo", "cuesta", "cobran", "tarifa", "cuanto"],
-        "a": "Nuestros paquetes empiezan en $120–200 USD (Landing Express), $300–500 USD (Growth) y $500–1,000+ USD (Pro · SaaS). Cada propuesta se ajusta al alcance real. ¿Quieres que te recomiende uno?"
+        "keywords": ["precio", "costo", "cuesta", "cobran", "tarifa", "cuanto", "pesos", "mxn", "dolares", "usd", "paquetes"],
+        "a": "Nuestros paquetes son: Landing Express de $250–350 USD (~$5,000–$7,000 MXN), Growth de $350–750 USD (~$7,000–$15,000 MXN) y Pro · SaaS desde $750+ USD (~$15,000+ MXN). Cada propuesta se ajusta al alcance real. ¿Quieres que te recomiende uno?"
       },
       {
         "q": "¿Cuánto tarda el proyecto?",
@@ -355,7 +358,7 @@
     "submitted": "✓ Enviado",
     "successToast": "¡Recibido! Te contactamos en menos de 24h.",
     "errorToast": "Hubo un problema al enviar el mensaje. Por favor intenta de nuevo.",
-    "budgets": ["< $200 USD", "$200 – $500 USD", "$500 – $1,000 USD", "$1,000+ USD"],
+    "budgets": ["$250 – $350 USD", "$350 – $750 USD", "$750 – $1,500 USD", "$1,500+ USD"],
     "services": [
       "Landing Express",
       "Growth (Landing + A/B)",
