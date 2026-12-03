@@ -42,7 +42,7 @@
     "closeMenu": "Cerrar menú",
     "menuLabel": "Menú",
     "menuLabelJp": "目次",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "brandJp": "朝日スタジオ",
     "language": "Idioma",
     "langEs": "ES",
@@ -304,7 +304,7 @@
       {
         "q": "¿Cómo empezamos a trabajar?",
         "keywords": ["empezar", "comenzar", "iniciar", "proceso", "contratar"],
-        "a": "Tres pasos: (1) llamada de descubrimiento, (2) propuesta y cotización, (3) kickoff. Puedes escribirnos a hola@asahi.studio o por WhatsApp."
+        "a": "Tres pasos: (1) llamada de descubrimiento, (2) propuesta y cotización, (3) kickoff. Puedes escribirnos a asahizv@gmail.com o por WhatsApp."
       },
       {
         "q": "¿Trabajan con clientes fuera de México?",
@@ -328,7 +328,7 @@
     "eyebrow": "Contacto · 連絡",
     "titleLine1": "Hagamos algo",
     "titleLine2": "memorable",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "whatsapp": "WhatsApp directo",
     "location": "CDMX · Guadalajara · Remoto",
     "responseTime": "Respondemos en menos de 24 horas hábiles.",
@@ -366,7 +366,7 @@
   "footer": {
     "tagline": "Estudio de diseño y desarrollo web en México. Landing pages, e-commerce y automatizaciones con IA que convierten visitas en clientes.",
     "location": "CDMX · Guadalajara · Remoto",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "navLabel": "Navegación",
     "navLabelJp": "目次",
     "servicesLabel": "Servicios",
@@ -392,7 +392,7 @@
     "greeting": "こんにちは. Soy el asistente de Asahi Studio. Pregúntame lo que quieras sobre nuestros servicios, paquetes o tiempos.",
     "placeholder": "Escribe tu pregunta…",
     "sendAria": "Enviar",
-    "fallback": "Buena pregunta. Esa la respondemos mejor 1 a 1: escríbenos a hola@asahi.studio o por WhatsApp y te contestamos en menos de 24h.",
-    "disclaimer": "Respuestas automáticas · Para casos complejos: hola@asahi.studio"
+    "fallback": "Buena pregunta. Esa la respondemos mejor 1 a 1: escríbenos a asahizv@gmail.com o por WhatsApp y te contestamos en menos de 24h.",
+    "disclaimer": "Respuestas automáticas · Para casos complejos: asahizv@gmail.com"
   }
 }

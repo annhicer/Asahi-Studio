@@ -248,7 +248,7 @@ export function Nav() {
               transition={{ delay: 0.6 }}
               className="relative flex items-center justify-between px-8 pb-8 font-mono text-[10px] uppercase tracking-[0.25em] text-background/50"
             >
-              <a href="mailto:hola@asahi.studio" className="hover:text-primary">
+              <a href="mailto:asahizv@gmail.com" className="hover:text-primary">
                 {t("email")}
               </a>
               <span className="font-jp">{t("brandJp")}</span>

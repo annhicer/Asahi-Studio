@@ -32,7 +32,7 @@ export function Contact() {
           <div className="md:col-span-5 space-y-8">
             <div className="space-y-4">
               <a
-                href="mailto:hola@asahi.studio"
+                href="mailto:asahizv@gmail.com"
                 className="group flex items-center justify-between border-b border-background/30 pb-3 text-xl transition hover:border-primary md:text-2xl"
               >
                 {t("email")}

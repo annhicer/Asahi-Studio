@@ -42,7 +42,7 @@
     "closeMenu": "Close menu",
     "menuLabel": "Menu",
     "menuLabelJp": "目次",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "brandJp": "朝日スタジオ",
     "language": "Language",
     "langEs": "ES",
@@ -300,7 +300,7 @@
       {
         "q": "How do we get started?",
         "keywords": ["start", "begin", "kickoff", "process", "hire"],
-        "a": "Three steps: (1) a discovery call, (2) proposal and quote, (3) kickoff. Reach us at hola@asahi.studio or on WhatsApp."
+        "a": "Three steps: (1) a discovery call, (2) proposal and quote, (3) kickoff. Reach us at asahizv@gmail.com or on WhatsApp."
       },
       {
         "q": "Do you work with clients outside Mexico?",
@@ -324,7 +324,7 @@
     "eyebrow": "Contact · 連絡",
     "titleLine1": "Let's build something",
     "titleLine2": "memorable",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "whatsapp": "Message us on WhatsApp",
     "location": "CDMX · Guadalajara · Remote",
     "responseTime": "We reply within 24 business hours.",
@@ -357,7 +357,7 @@
   "footer": {
     "tagline": "A web design and development studio in Mexico. Landing pages, e-commerce and AI automations that turn visits into customers.",
     "location": "CDMX · Guadalajara · Remote",
-    "email": "hola@asahi.studio",
+    "email": "asahizv@gmail.com",
     "navLabel": "Navigation",
     "navLabelJp": "目次",
     "servicesLabel": "Services",
@@ -383,7 +383,7 @@
     "greeting": "こんにちは. I'm the Asahi Studio assistant. Ask me anything about our services, packages or timelines.",
     "placeholder": "Type your question…",
     "sendAria": "Send",
-    "fallback": "Good question. That one's best answered 1-on-1: write to us at hola@asahi.studio or on WhatsApp and we'll reply within 24h.",
-    "disclaimer": "Automated replies · For anything complex: hola@asahi.studio"
+    "fallback": "Good question. That one's best answered 1-on-1: write to us at asahizv@gmail.com or on WhatsApp and we'll reply within 24h.",
+    "disclaimer": "Automated replies · For anything complex: asahizv@gmail.com"
   }
 }

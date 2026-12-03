@@ -74,7 +74,7 @@ export function Footer() {
             <p className="mt-4 max-w-sm text-sm text-foreground/60">{t("tagline")}</p>
             <address className="mt-6 space-y-1 font-mono text-[11px] uppercase not-italic tracking-widest text-muted-foreground">
               <p>{t("location")}</p>
-              <a href="mailto:hola@asahi.studio" className="block transition hover:text-primary">
+              <a href="mailto:asahizv@gmail.com" className="block transition hover:text-primary">
                 {t("email")}
               </a>
             </address>

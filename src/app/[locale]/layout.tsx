@@ -114,7 +114,7 @@ function StructuredData({ locale }: { locale: string }) {
       locale === "es"
         ? "Estudio de diseño y desarrollo web en México. Landing pages de alta conversión, e-commerce escalable y automatizaciones con inteligencia artificial."
         : "A web design and development studio in Mexico. High-conversion landing pages, scalable e-commerce and AI-driven automations.",
-    email: "hola@asahi.studio",
+    email: "asahizv@gmail.com",
     priceRange: "$120 - $1,000+ USD",
     address: {
       "@type": "PostalAddress",
@@ -223,7 +223,7 @@ export default async function LocaleLayout({
             <h1>{t("noscriptTitle")}</h1>
             <p>{t("noscriptBody")}</p>
             <p>
-              {t("noscriptContact")}: <a href="mailto:hola@asahi.studio">hola@asahi.studio</a>
+              {t("noscriptContact")}: <a href="mailto:asahizv@gmail.com">asahizv@gmail.com</a>
             </p>
           </main>
         </noscript>
