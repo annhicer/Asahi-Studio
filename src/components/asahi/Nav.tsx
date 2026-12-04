@@ -3,16 +3,23 @@
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { usePathname, useRouter } from "@/i18n/navigation";
+import { Link, usePathname, useRouter } from "@/i18n/navigation";
 
-const LINK_IDS = ["services", "process", "work", "pricing", "faq", "contact"] as const;
+const NAV_ITEMS = [
+  { id: "services", href: "/servicios/landing-pages", jp: "提供" },
+  { id: "process", href: "/#process", jp: "道" },
+  { id: "work", href: "/#work", jp: "作" },
+  { id: "pricing", href: "/precios", jp: "料" },
+  { id: "blog", href: "/blog", jp: "記" },
+  { id: "contact", href: "/contacto", jp: "連" },
+] as const;
 
 function useActiveSection() {
   const [active, setActive] = useState<string | null>(null);
   useEffect(() => {
-    const sections = LINK_IDS.map((id) => document.getElementById(id)).filter(
-      Boolean,
-    ) as HTMLElement[];
+    const ids = ["services", "process", "work", "pricing", "faq", "contact"];
+    const sections = ids.map((id) => document.getElementById(id)).filter(Boolean) as HTMLElement[];
+    if (sections.length === 0) return;
     const observer = new IntersectionObserver(
       (entries) => {
         for (const e of entries) {
@@ -37,11 +44,11 @@ export function Nav() {
   const { scrollY } = useScroll();
   const active = useActiveSection();
 
-  const links = LINK_IDS.map((id) => ({
-    id,
-    href: `#${id}`,
-    label: t(`links.${id}.label`),
-    jp: t(`links.${id}.jp`),
+  const links = NAV_ITEMS.map((item) => ({
+    id: item.id,
+    href: item.href,
+    label: item.id === "blog" ? "Blog" : t(`links.${item.id}.label`),
+    jp: item.id === "blog" ? item.jp : t(`links.${item.id}.jp`),
   }));
 
   useMotionValueEvent(scrollY, "change", (y) => {
@@ -75,8 +82,8 @@ export function Nav() {
         className="fixed top-0 left-0 right-0 z-[70] border-b border-foreground/10 bg-background/70 backdrop-blur-xl"
       >
         <div className="mx-auto flex max-w-[1400px] items-center justify-between px-6 py-4 md:px-10">
-          <a
-            href="#top"
+          <Link
+            href="/"
             className="no-tap-highlight flex items-center gap-2.5"
             aria-label={t("ariaHome")}
           >
@@ -85,25 +92,33 @@ export function Nav() {
               Asahi<span className="italic text-primary">.</span>
             </span>
             <span className="font-jp text-xs text-muted-foreground hidden sm:inline">朝日</span>
-          </a>
+          </Link>
 
           <nav className="hidden items-center gap-7 md:flex" aria-label={t("ariaMain")}>
-            {links.map(({ label, href, id }) => (
-              <a
-                key={href}
-                href={href}
-                className={`group relative text-sm transition ${
-                  active === id ? "text-foreground" : "text-foreground/60 hover:text-foreground"
-                }`}
-              >
-                {label}
-                <span
-                  className={`absolute -bottom-1 left-0 h-px bg-primary transition-all duration-300 ${
-                    active === id ? "w-full" : "w-0 group-hover:w-full"
+            {links.map(({ label, href, id }) => {
+              const isCurrent =
+                (href.startsWith("/servicios") && pathname.startsWith("/servicios")) ||
+                (href === "/precios" && pathname === "/precios") ||
+                (href === "/blog" && pathname.startsWith("/blog")) ||
+                (href === "/contacto" && pathname === "/contacto") ||
+                (pathname === "/" && active === id);
+              return (
+                <Link
+                  key={href}
+                  href={href}
+                  className={`group relative text-sm transition ${
+                    isCurrent ? "text-foreground" : "text-foreground/60 hover:text-foreground"
                   }`}
-                />
-              </a>
-            ))}
+                >
+                  {label}
+                  <span
+                    className={`absolute -bottom-1 left-0 h-px bg-primary transition-all duration-300 ${
+                      isCurrent ? "w-full" : "w-0 group-hover:w-full"
+                    }`}
+                  />
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="flex items-center gap-3">
@@ -129,13 +144,13 @@ export function Nav() {
               </button>
             </div>
 
-            <a
-              href="#contact"
+            <Link
+              href="/contacto"
               className="group hidden items-center gap-2 border border-foreground bg-foreground px-4 py-2 text-sm font-medium text-background transition hover:bg-primary hover:border-primary sm:inline-flex"
             >
               {t("ctaDesktop")}
               <span className="transition group-hover:translate-x-0.5">→</span>
-            </a>
+            </Link>
 
             {/* Mobile hamburger */}
             <button
@@ -211,35 +226,35 @@ export function Nav() {
               </div>
               <nav className="mt-6 flex flex-col" aria-label={t("ariaMobile")}>
                 {links.map(({ label, jp, href }, i) => (
-                  <motion.a
+                  <motion.div
                     key={href}
-                    href={href}
-                    onClick={() => setOpen(false)}
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     exit={{ opacity: 0, y: 10 }}
                     transition={{ delay: 0.15 + i * 0.06, duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
-                    className="no-tap-highlight group flex items-baseline justify-between border-b border-background/15 py-4"
                   >
-                    <span className="font-display text-4xl leading-none transition group-active:italic group-active:text-primary">
-                      {label}
-                    </span>
-                    <span className="font-jp text-sm text-primary">{jp}</span>
-                  </motion.a>
+                    <Link
+                      href={href}
+                      onClick={() => setOpen(false)}
+                      className="no-tap-highlight group flex items-baseline justify-between border-b border-background/15 py-4"
+                    >
+                      <span className="font-display text-4xl leading-none transition group-active:italic group-active:text-primary">
+                        {label}
+                      </span>
+                      <span className="font-jp text-sm text-primary">{jp}</span>
+                    </Link>
+                  </motion.div>
                 ))}
               </nav>
 
-              <motion.a
-                href="#contact"
+              <Link
+                href="/contacto"
                 onClick={() => setOpen(false)}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.55, duration: 0.5 }}
                 className="group mt-10 inline-flex items-center justify-between bg-primary px-6 py-4 text-base font-medium text-primary-foreground"
               >
                 {t("ctaMobile")}
                 <span className="transition group-hover:translate-x-1">→</span>
-              </motion.a>
+              </Link>
             </div>
 
             <motion.div

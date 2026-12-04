@@ -1,10 +1,40 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
 import { Magnetic } from "./Magnetic";
 
-const NAV_IDS = ["services", "process", "work", "pricing", "faq", "contact"] as const;
+const CITY_LINKS = [
+  { slug: "guadalajara", name: "Guadalajara" },
+  { slug: "ciudad-de-mexico", name: "Ciudad de México" },
+  { slug: "monterrey", name: "Monterrey" },
+  { slug: "queretaro", name: "Querétaro" },
+  { slug: "puebla", name: "Puebla" },
+] as const;
+
+const SERVICE_LINKS = [
+  {
+    href: "/servicios/landing-pages",
+    es: "Landing pages de alta conversión",
+    en: "High-conversion landing pages",
+  },
+  {
+    href: "/servicios/diseno-web",
+    es: "Diseño y desarrollo web",
+    en: "Web design & development",
+  },
+  {
+    href: "/servicios/tiendas-en-linea",
+    es: "Tiendas en línea & E-commerce",
+    en: "Online stores & E-commerce",
+  },
+  {
+    href: "/servicios/desarrollo-a-medida",
+    es: "Desarrollo a medida & IA",
+    en: "Custom development & AI",
+  },
+] as const;
 
 /** Seigaiha (青海波) wave pattern divider. */
 function Seigaiha() {
@@ -52,8 +82,18 @@ function Seigaiha() {
 export function Footer() {
   const t = useTranslations("footer");
   const nav = useTranslations("nav");
+  const locale = useLocale();
+  const isEs = locale === "es";
   const year = new Date().getFullYear();
-  const servicesList = t.raw("servicesList") as string[];
+
+  const navLinks = [
+    { href: "/", label: isEs ? "Inicio" : "Home" },
+    { href: "/precios", label: nav("links.pricing.label") },
+    { href: "/#work", label: nav("links.work.label") },
+    { href: "/#process", label: nav("links.process.label") },
+    { href: "/blog", label: "Blog" },
+    { href: "/contacto", label: nav("links.contact.label") },
+  ];
 
   return (
     <footer
@@ -66,11 +106,11 @@ export function Footer() {
         <div className="grid gap-12 md:grid-cols-12">
           {/* Brand */}
           <div className="md:col-span-5">
-            <a href="#top" className="flex items-center gap-2.5" aria-label={t("backToTopAria")}>
+            <Link href="/" className="flex items-center gap-2.5" aria-label={t("backToTopAria")}>
               <span className="h-3 w-3 rounded-full bg-primary" />
               <span className="font-display text-2xl">Asahi Studio</span>
               <span className="font-jp text-sm text-muted-foreground">朝日</span>
-            </a>
+            </Link>
             <p className="mt-4 max-w-sm text-sm text-foreground/60">{t("tagline")}</p>
             <address className="mt-6 space-y-1 font-mono text-[11px] uppercase not-italic tracking-widest text-muted-foreground">
               <p>{t("location")}</p>
@@ -86,15 +126,15 @@ export function Footer() {
               {t("navLabel")} · <span className="font-jp">{t("navLabelJp")}</span>
             </p>
             <ul className="mt-4 space-y-2.5">
-              {NAV_IDS.map((id) => (
-                <li key={id}>
-                  <a
-                    href={`#${id}`}
+              {navLinks.map((item) => (
+                <li key={item.href}>
+                  <Link
+                    href={item.href}
                     className="group inline-flex items-center gap-2 text-sm text-foreground/70 transition hover:text-foreground"
                   >
                     <span className="h-px w-0 bg-primary transition-all duration-300 group-hover:w-4" />
-                    {nav(`links.${id}.label`)}
-                  </a>
+                    {item.label}
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -105,27 +145,53 @@ export function Footer() {
               {t("servicesLabel")} · <span className="font-jp">{t("servicesLabelJp")}</span>
             </p>
             <ul className="mt-4 space-y-2.5">
-              {servicesList.map((s) => (
-                <li key={s} className="text-sm text-foreground/70">
-                  {s}
+              {SERVICE_LINKS.map((s) => (
+                <li key={s.href}>
+                  <Link
+                    href={s.href}
+                    className="group inline-flex items-center gap-2 text-sm text-foreground/70 transition hover:text-foreground"
+                  >
+                    <span className="h-px w-0 bg-primary transition-all duration-300 group-hover:w-4" />
+                    {isEs ? s.es : s.en}
+                  </Link>
                 </li>
               ))}
             </ul>
             <Magnetic strength={0.25}>
-              <a
-                href="#contact"
+              <Link
+                href="/contacto"
                 className="group mt-6 inline-flex items-center gap-3 border border-foreground bg-foreground px-5 py-3 text-sm font-medium text-background transition hover:bg-primary hover:border-primary"
               >
                 {t("cta")}
                 <span className="transition group-hover:translate-x-1">→</span>
-              </a>
+              </Link>
             </Magnetic>
           </div>
         </div>
 
+        {/* Local SEO City Links */}
+        <div className="mt-12 border-t border-foreground/10 pt-8">
+          <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
+            {isEs ? "Diseño web en México" : "Web design in Mexico"} ·{" "}
+            <span className="font-jp">都市</span>
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-2">
+            {CITY_LINKS.map((city) => (
+              <li key={city.slug}>
+                <Link
+                  href={`/diseno-web/${city.slug}`}
+                  className="text-xs text-foreground/65 transition hover:text-primary"
+                >
+                  {isEs ? `Diseño web en ${city.name}` : `Web design in ${city.name}`}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* Giant wordmark */}
         <div
-          className="mt-16 overflow-hidden border-t border-foreground/10 pt-10"
+          className="mt-14 overflow-hidden border-t border-foreground/10 pt-10"
           aria-hidden="true"
         >
           <motion.p

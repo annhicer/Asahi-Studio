@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Fraunces, Inter_Tight, JetBrains_Mono, Noto_Serif_JP } from "next/font/google";
 import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
@@ -6,6 +7,7 @@ import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { MotionConfig } from "framer-motion";
 import { Preloader } from "@/components/asahi/Preloader";
+import { SITE_URL } from "@/lib/seo";
 import "../globals.css";
 
 const fraunces = Fraunces({
@@ -36,8 +38,6 @@ const notoSerifJp = Noto_Serif_JP({
   display: "swap",
 });
 
-const SITE_URL = "https://asahistudio.lat";
-
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -49,8 +49,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
-  const path = locale === routing.defaultLocale ? "/" : `/${locale}`;
-  const url = `${SITE_URL}${path}`;
+  const url = `${SITE_URL}/${locale}`;
   const ogLocale = locale === "es" ? "es_MX" : "en_US";
 
   return {
@@ -63,8 +62,8 @@ export async function generateMetadata({
     alternates: {
       canonical: url,
       languages: {
-        es: `${SITE_URL}/es`,
-        en: `${SITE_URL}/en`,
+        "es-MX": `${SITE_URL}/es`,
+        "en-US": `${SITE_URL}/en`,
         "x-default": `${SITE_URL}/es`,
       },
     },
@@ -205,6 +204,27 @@ export default async function LocaleLayout({
       <body
         className={`${fraunces.variable} ${interTight.variable} ${jetbrainsMono.variable} ${notoSerifJp.variable}`}
       >
+        <Script
+          id="gtm-loader"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-PMLSDMP5"
+          strategy="afterInteractive"
+        />
+        <Script id="gtm-datalayer" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
+          `}
+        </Script>
+        <noscript>
+          <iframe
+            src="https://www.googletagmanager.com/ns.html?id=GTM-PMLSDMP5"
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         <NextIntlClientProvider>
           <MotionConfig reducedMotion="user">
             <Preloader />
