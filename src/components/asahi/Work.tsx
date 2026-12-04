@@ -27,7 +27,7 @@ export function Work({ projects: items }: { projects: PublicProject[] }) {
   return (
     <section
       id="work"
-      className="relative border-t border-foreground/15 bg-foreground text-background"
+      className="relative overflow-x-clip border-t border-foreground/15 bg-foreground text-background"
     >
       <div className="mx-auto max-w-[1400px] px-6 py-24 md:px-10 md:py-32">
         <div className="flex items-end justify-between">
@@ -35,7 +35,7 @@ export function Work({ projects: items }: { projects: PublicProject[] }) {
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-background/60">
               <span className="text-primary">●</span> {t("eyebrow")}
             </p>
-            <h2 className="mt-4 font-display text-5xl font-semibold leading-[0.95] md:text-7xl text-balance">
+            <h2 className="mt-4 font-display text-4xl font-semibold leading-[0.95] sm:text-5xl md:text-7xl text-balance">
               {t("titlePre")} <span className="italic text-primary">{t("titleHighlight")}</span>.
             </h2>
           </div>

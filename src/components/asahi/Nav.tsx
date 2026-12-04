@@ -174,7 +174,7 @@ export function Nav() {
             animate={{ clipPath: "circle(150% at calc(100% - 3rem) 2rem)" }}
             exit={{ clipPath: "circle(0% at calc(100% - 3rem) 2rem)" }}
             transition={{ duration: 0.6, ease: [0.76, 0, 0.24, 1] }}
-            className="fixed inset-0 z-[75] flex flex-col bg-foreground text-background md:hidden"
+            className="fixed inset-0 z-[75] flex flex-col overflow-hidden bg-foreground text-background md:hidden"
           >
             <div className="pointer-events-none absolute inset-0 grain" />
             {/* Decorative sun */}

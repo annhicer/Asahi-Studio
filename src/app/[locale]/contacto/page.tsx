@@ -53,7 +53,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
         <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
           <span className="text-primary">●</span> {isEs ? "Contacto · 連絡" : "Contact · 連絡"}
         </p>
-        <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+        <h1 className="mt-5 max-w-4xl break-words font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
           {isEs ? "Cotiza tu proyecto sin compromiso." : "Let's scope your project."}
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-foreground/75">
@@ -63,7 +63,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
         </p>
 
         <div className="mt-14 grid gap-12 border-t border-foreground/15 pt-12 md:grid-cols-12">
-          <div className="space-y-8 md:col-span-5">
+          <div className="min-w-0 space-y-8 md:col-span-5">
             <div className="space-y-4">
               <a
                 href={`mailto:${CONTACT_EMAIL}`}
@@ -95,7 +95,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
             </div>
           </div>
 
-          <div className="bg-foreground p-6 text-background md:col-span-7 md:p-10">
+          <div className="min-w-0 bg-foreground p-6 text-background md:col-span-7 md:p-10">
             <ContactForm />
           </div>
         </div>

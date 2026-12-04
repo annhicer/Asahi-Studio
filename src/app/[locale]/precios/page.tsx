@@ -177,7 +177,7 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
           <span className="text-primary">●</span>{" "}
           {isEs ? "Inversión transparente · 料金" : "Transparent pricing · 料金"}
         </p>
-        <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+        <h1 className="mt-5 max-w-4xl break-words font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
           {isEs
             ? "¿Cuánto cuesta una página web en México?"
             : "Transparent web design & landing page pricing."}
@@ -204,7 +204,7 @@ export default async function PricingPage({ params }: { params: Promise<{ locale
               : "How our packages compare in the market"}
           </h2>
 
-          <div className="mt-10 overflow-x-auto border border-foreground/15">
+          <div className="mt-10 max-w-full overflow-x-auto border border-foreground/15">
             <table className="w-full min-w-[680px] border-collapse text-left text-sm">
               <thead>
                 <tr className="border-b border-foreground/15 bg-secondary/60 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">

@@ -19,7 +19,7 @@ export function Testimonials({ items: testimonials }: { items: PublicTestimonial
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-background/60">
               <span className="text-primary">●</span> {t("eyebrow")}
             </p>
-            <h2 className="mt-4 max-w-3xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+            <h2 className="mt-4 max-w-3xl font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
               {t("titlePre")} <span className="italic text-primary">{t("titleHighlight")}</span>.
             </h2>
           </div>

@@ -17,7 +17,7 @@ export function SubpageShell({ locale, breadcrumbs, children }: SubpageShellProp
   const jsonLd = breadcrumbJsonLd(locale, breadcrumbs);
 
   return (
-    <div id="top" className="min-h-screen bg-background text-foreground">
+    <div id="top" className="min-h-screen overflow-x-clip bg-background text-foreground">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

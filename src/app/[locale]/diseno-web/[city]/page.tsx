@@ -85,7 +85,7 @@ export default async function CityPage({
           <span className="font-jp">都市</span>
         </p>
 
-        <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+        <h1 className="mt-5 max-w-4xl break-words font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
           {data.h1}
         </h1>
 
@@ -124,7 +124,7 @@ export default async function CityPage({
       {/* Local context + Sectors */}
       <section className="border-t border-foreground/15">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-6 py-20 md:grid-cols-12 md:px-10 md:py-24">
-          <div className="md:col-span-5">
+          <div className="min-w-0 md:col-span-5">
             <h2 className="font-display text-3xl font-semibold leading-tight md:text-4xl">
               {data.localContextTitle}
             </h2>
@@ -135,7 +135,7 @@ export default async function CityPage({
             </div>
           </div>
 
-          <div className="md:col-span-7">
+          <div className="min-w-0 md:col-span-7">
             <p className="font-mono text-xs uppercase tracking-[0.25em] text-muted-foreground">
               <span className="text-primary">●</span> {data.sectorsTitle}
             </p>

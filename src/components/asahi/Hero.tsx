@@ -137,7 +137,7 @@ export function Hero() {
           <span className="font-jp text-foreground/80">{t("eyebrowJp")}</span> · {t("eyebrow")}
         </motion.p>
 
-        <h1 className="mt-6 font-display text-[clamp(3rem,10vw,9rem)] font-semibold leading-[0.9] tracking-tight text-balance">
+        <h1 className="mt-6 font-display text-[clamp(2.5rem,10vw,9rem)] font-semibold leading-[0.9] tracking-tight text-balance">
           {[t("titleLine1"), t("titleLine2")].map((w, i) => (
             <span
               key={w}

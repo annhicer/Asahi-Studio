@@ -28,14 +28,14 @@ export function Pricing() {
   }));
 
   return (
-    <section id="pricing" className="relative border-t border-foreground/15">
+    <section id="pricing" className="relative overflow-x-clip border-t border-foreground/15">
       <div className="mx-auto max-w-[1400px] px-6 py-24 md:px-10 md:py-32">
         <div className="flex flex-col items-start justify-between gap-6 md:flex-row md:items-end">
           <div>
             <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
               <span className="text-primary">●</span> {t("eyebrow")}
             </p>
-            <h2 className="mt-4 max-w-3xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+            <h2 className="mt-4 max-w-3xl font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
               {t("titlePre")} <span className="italic text-primary">{t("titleHighlight")}</span>.
             </h2>
           </div>
@@ -79,8 +79,8 @@ export function Pricing() {
               </p>
 
               <div className="mt-8">
-                <div className="flex items-baseline gap-2">
-                  <span className="font-display text-5xl tracking-tight md:text-6xl">
+                <div className="flex flex-wrap items-baseline gap-2">
+                  <span className="font-display text-4xl tracking-tight sm:text-5xl md:text-6xl">
                     {p.price}
                   </span>
                   <span

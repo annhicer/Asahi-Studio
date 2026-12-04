@@ -79,12 +79,12 @@ export function Faq() {
     >
       <div className="mx-auto max-w-[1400px] px-6 py-24 md:px-10 md:py-32">
         <div className="grid gap-12 md:grid-cols-12">
-          <div className="md:col-span-4">
+          <div className="min-w-0 md:col-span-4">
             <div className="md:sticky md:top-28">
               <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
                 <span className="text-primary">●</span> {t("eyebrow")}
               </p>
-              <h2 className="mt-4 font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-6xl text-balance">
+              <h2 className="mt-4 font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-6xl text-balance">
                 {t("titlePre")} <span className="italic text-primary">{t("titleHighlight")}</span>.
               </h2>
               <p className="mt-6 max-w-sm text-foreground/70">{t("description")}</p>
@@ -98,7 +98,7 @@ export function Faq() {
             </div>
           </div>
 
-          <div className="md:col-span-8">
+          <div className="min-w-0 md:col-span-8">
             <div className="border-t border-foreground/15">
               {faqs.map((f, i) => (
                 <FaqItem

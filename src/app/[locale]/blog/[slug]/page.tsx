@@ -97,7 +97,7 @@ export default async function BlogPostPage({
             </span>
           </div>
 
-          <h1 className="mt-5 font-display text-4xl font-semibold leading-[1.02] tracking-tight md:text-6xl text-balance">
+          <h1 className="mt-5 break-words font-display text-3xl font-semibold leading-[1.04] tracking-tight sm:text-4xl md:text-6xl text-balance">
             {post.title}
           </h1>
 
@@ -112,7 +112,7 @@ export default async function BlogPostPage({
 
         {/* Body + Sticky Table of Contents */}
         <div className="mt-14 grid gap-12 border-t border-foreground/15 pt-12 lg:grid-cols-12">
-          <aside className="lg:col-span-4">
+          <aside className="min-w-0 lg:col-span-4">
             <div className="border border-foreground/15 p-6 lg:sticky lg:top-28">
               <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-muted-foreground">
                 {isEs ? "Contenido" : "Table of contents"} · <span className="font-jp">目次</span>
@@ -148,7 +148,7 @@ export default async function BlogPostPage({
             </div>
           </aside>
 
-          <div className="space-y-14 lg:col-span-8">
+          <div className="min-w-0 space-y-14 lg:col-span-8">
             {post.sections.map((section) => (
               <section key={section.id} id={section.id} className="scroll-mt-28">
                 <h2 className="font-display text-2xl font-semibold leading-tight md:text-4xl">
@@ -169,7 +169,7 @@ export default async function BlogPostPage({
                 )}
 
                 {section.table && (
-                  <div className="mt-7 overflow-x-auto border border-foreground/15">
+                  <div className="mt-7 max-w-full overflow-x-auto border border-foreground/15">
                     <table className="w-full min-w-[560px] border-collapse text-left text-sm">
                       <thead>
                         <tr className="border-b border-foreground/15 bg-secondary/60 font-mono text-[11px] uppercase tracking-widest text-muted-foreground">

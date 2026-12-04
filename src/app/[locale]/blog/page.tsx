@@ -56,7 +56,7 @@ export default async function BlogIndexPage({ params }: { params: Promise<{ loca
         <p className="font-mono text-xs uppercase tracking-[0.3em] text-muted-foreground">
           <span className="text-primary">●</span> Blog · <span className="font-jp">記事</span>
         </p>
-        <h1 className="mt-5 max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+        <h1 className="mt-5 max-w-4xl break-words font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
           {isEs
             ? "Guías claras de diseño web, conversión y SEO."
             : "Clear guides on web design, conversion & SEO."}

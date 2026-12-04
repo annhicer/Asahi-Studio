@@ -22,14 +22,14 @@ export function Contact() {
         <p className="font-mono text-xs uppercase tracking-[0.3em] text-background/60">
           <span className="text-primary">●</span> {t("eyebrow")}
         </p>
-        <h2 className="mt-6 max-w-4xl font-display text-6xl font-semibold leading-[0.9] tracking-tight md:text-[9rem] text-balance">
+        <h2 className="mt-6 max-w-4xl font-display text-4xl font-semibold leading-[0.92] tracking-tight sm:text-6xl md:text-[9rem] text-balance">
           {t("titleLine1")}
           <br />
           <span className="italic">{t("titleLine2")}</span>.
         </h2>
 
         <div className="mt-20 grid gap-16 md:grid-cols-12">
-          <div className="md:col-span-5 space-y-8">
+          <div className="min-w-0 space-y-8 md:col-span-5">
             <div className="space-y-4">
               <a
                 href="mailto:asahizv@gmail.com"
@@ -57,7 +57,7 @@ export function Contact() {
             </div>
           </div>
 
-          <div className="md:col-span-7">
+          <div className="min-w-0 md:col-span-7">
             <ContactForm />
           </div>
         </div>

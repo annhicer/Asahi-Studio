@@ -86,7 +86,7 @@ export default async function ServicePage({
           </span>
         </div>
 
-        <h1 className="mt-6 max-w-4xl font-display text-5xl font-semibold leading-[0.95] tracking-tight md:text-7xl text-balance">
+        <h1 className="mt-6 max-w-4xl break-words font-display text-4xl font-semibold leading-[0.95] tracking-tight sm:text-5xl md:text-7xl text-balance">
           {service.h1}
         </h1>
 
@@ -128,7 +128,7 @@ export default async function ServicePage({
       {/* Deep content + Deliverables */}
       <section className="border-t border-foreground/15">
         <div className="mx-auto grid max-w-[1400px] gap-12 px-6 py-20 md:grid-cols-12 md:px-10 md:py-24">
-          <div className="md:col-span-6">
+          <div className="min-w-0 md:col-span-6">
             <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight md:text-4xl">
               {service.introTitle}
             </h2>
@@ -149,7 +149,7 @@ export default async function ServicePage({
             </div>
           </div>
 
-          <div className="space-y-10 md:col-span-6">
+          <div className="min-w-0 space-y-10 md:col-span-6">
             <div>
               <h2 className="font-display text-2xl font-semibold md:text-3xl">
                 {service.deliverablesTitle}
