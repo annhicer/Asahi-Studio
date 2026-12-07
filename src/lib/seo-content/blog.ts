@@ -1,6 +1,7 @@
 import type { FaqItem, SeoLocale } from "@/lib/seo";
 
 export type BlogSlug =
+  | "aeo-chatgpt-perplexity-motores-ia-2026"
   | "cuanto-cuesta-pagina-web-mexico-2026"
   | "landing-pages-que-convierten-estructura-ejemplos"
   | "landing-page-vs-sitio-web-cual-necesitas";
@@ -34,6 +35,7 @@ export type BlogPost = {
 };
 
 export const BLOG_SLUGS: BlogSlug[] = [
+  "aeo-chatgpt-perplexity-motores-ia-2026",
   "cuanto-cuesta-pagina-web-mexico-2026",
   "landing-pages-que-convierten-estructura-ejemplos",
   "landing-page-vs-sitio-web-cual-necesitas",
@@ -57,6 +59,255 @@ export function estimateReadingMinutes(post: BlogPost): number {
 }
 
 const BLOG_DATA: Record<BlogSlug, Record<SeoLocale, BlogPost>> = {
+  "aeo-chatgpt-perplexity-motores-ia-2026": {
+    es: {
+      slug: "aeo-chatgpt-perplexity-motores-ia-2026",
+      category: "AEO & IA",
+      datePublished: "2026-12-07",
+      dateLabel: "7 dic 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle:
+        "AEO (Answer Engine Optimization) para ChatGPT, Perplexity y Motores de IA en 2026 | Asahi Studio",
+      metaDescription:
+        "Guía práctica de AEO y GEO en 2026: cómo estructurar tu sitio web, datos estructurados, robots.txt y contenido citable para aparecer en ChatGPT, Perplexity y Google AI Overviews.",
+      keywords:
+        "aeo 2026, answer engine optimization, geo méxico, posicionamiento en chatgpt, aparecer en perplexity, google ai overviews, optimización motores de ia",
+      title: "AEO (Answer Engine Optimization) para ChatGPT, Perplexity y motores de IA en 2026",
+      excerpt:
+        "Cómo lograr que ChatGPT Search, Perplexity, Claude y Google AI Overviews recomienden y citen tu negocio en lugar de solo enviar clics a tu competencia.",
+      relatedServiceHref: "/servicios/desarrollo-a-medida",
+      relatedServiceLabel: "Ver servicio de Desarrollo Web, SEO e IA",
+      sections: [
+        {
+          id: "que-es-aeo",
+          heading: "Qué es AEO (Answer Engine Optimization) y por qué importa en 2026",
+          paragraphs: [
+            "Durante quince años el objetivo único fue aparecer entre los diez enlaces azules de Google. En 2026 ese comportamiento cambió de forma irreversible: millones de compradores B2B y consumidores en México preguntan directamente a ChatGPT, Perplexity o Google AI Overviews cosas como '¿cuánto cuesta una landing page profesional en México?' o '¿qué agencia diseña sitios rápidos en Next.js en Guadalajara?'.",
+            "AEO (Answer Engine Optimization) —también llamado GEO (Generative Engine Optimization)— es la disciplina de estructurar tu sitio web, tu código técnico y tu contenido para que los motores de respuesta con IA entiendan tu propuesta, verifiquen tu autoridad y te citen como fuente o recomendación directa.",
+            "Lo más interesante para negocios en crecimiento es que un sitio bien estructurado con 15 a 30 páginas claras puede ganar citas en Perplexity y ChatGPT mucho más rápido que esperar un año a desplazar directorios gigantes en el SEO clásico.",
+          ],
+        },
+        {
+          id: "seo-vs-aeo",
+          heading: "SEO tradicional vs. AEO para motores de IA: diferencias clave",
+          paragraphs: [
+            "AEO no reemplaza al SEO técnico; se construye encima de él. Si tu sitio no se puede rastrear o tarda 5 segundos en renderizar JavaScript, ningún motor de IA te va a leer. La diferencia está en cómo se consume y se premia la información:",
+          ],
+          table: {
+            headers: [
+              "Dimensión",
+              "SEO Tradicional",
+              "AEO / GEO (ChatGPT, Perplexity, AI Overviews)",
+            ],
+            rows: [
+              [
+                "Objetivo principal",
+                "Posicionar URLs en el top 10 de Google",
+                "Ser citado y recomendado dentro de la respuesta generada",
+              ],
+              [
+                "Formato ganador",
+                "Artículos largos orientados a palabra clave",
+                "Respuestas directas, tablas comparativas y bloques citables de 40–80 palabras",
+              ],
+              [
+                "Crawlers clave",
+                "Googlebot, Bingbot",
+                "OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot y Googlebot",
+              ],
+              [
+                "Datos estructurados",
+                "Rich snippets (estrellas, breadcrumbs)",
+                "Entidades claras: Organization, Service, FAQPage, Article y precios verificables",
+              ],
+              [
+                "Métrica de éxito",
+                "Impresiones, CTR y posición promedio",
+                "Menciones de marca, citas con enlace y tráfico referido desde motores de IA",
+              ],
+            ],
+          },
+        },
+        {
+          id: "como-leen-los-motores-de-ia",
+          heading: "Cómo rastrean y eligen fuentes ChatGPT, Perplexity y AI Overviews",
+          paragraphs: [
+            "A diferencia de un humano que navega animaciones complejas, los rastreadores de IA priorizan HTML limpio entregado desde el servidor (SSR o SSG, como en Next.js) y buscan evidencia verificable: cifras concretas, rangos de precios reales, ubicaciones, casos de estudio y autoría clara.",
+            "Cuando un sitio es una sola página sin URLs dedicadas o bloquea el contenido tras pantallas de carga pesadas en JavaScript, el motor de IA extrae poco contexto y prefiere citar a un competidor que sí publicó una tabla clara de servicios y preguntas frecuentes.",
+          ],
+          bullets: [
+            "ChatGPT Search (OAI-SearchBot / Bing): valora fuertemente sitios bien indexados en Bing y Google, páginas con precios claros y estructura semántica H1–H3.",
+            "Perplexity (PerplexityBot): prioriza guías recientes (2026), tablas comparativas, datos numéricos concretos y respuestas concisas justo debajo de cada subtítulo.",
+            "Google AI Overviews: combina tu reputación orgánica, Core Web Vitals, Schema JSON-LD y concordancia exacta con la intención de búsqueda.",
+          ],
+        },
+        {
+          id: "checklist-tecnico-aeo-2026",
+          heading: "Checklist técnico de AEO que debes implementar en tu sitio hoy",
+          paragraphs: [
+            "Antes de escribir más contenido, asegúrate de que tu infraestructura técnica permita que los motores de IA lean tu sitio sin fricción:",
+          ],
+          bullets: [
+            "1. Permite crawlers de IA en robots.txt: no bloquees por accidente a GPTBot, OAI-SearchBot, PerplexityBot ni ClaudeBot si quieres que te recomienden.",
+            "2. Renderizado SSR o estático (SSG): sirve el texto real en el HTML inicial (Next.js App Router, Astro o Webflow), evitando SPAs que dependen de JS para mostrar el contenido.",
+            "3. Host canónico único y sitemap limpio: una sola versión (por ejemplo https://www.asahistudio.lat) con sitemap.xml actualizado y etiquetas hreflang correctas si eres bilingüe.",
+            "4. Schema JSON-LD completo: conecta Organization/ProfessionalService, Service (con precios y monedas), FAQPage, Article y BreadcrumbList.",
+            "5. Arquitectura multipágina por intención: una URL clara por servicio, por ciudad principal y por pregunta de dinero (como precios o comparativas).",
+          ],
+        },
+        {
+          id: "como-escribir-contenido-citable",
+          heading: "Cómo redactar contenido que las IA citan palabra por palabra",
+          paragraphs: [
+            "Los modelos de lenguaje fragmentan tus páginas en pasajes independientes antes de redactar una respuesta. Si un párrafo depende de leer cinco párrafos anteriores para tener sentido, rara vez será citado.",
+            "Aplica la regla de 'respuesta primero': justo después de cada H2 formulado como pregunta o tema claro, escribe un bloque autónomo de 2 a 3 oraciones que responda de frente con datos concretos, y luego desarrolla los matices con listas o tablas.",
+          ],
+          bullets: [
+            "Publica rangos de precios reales en lugar de esconder todo tras 'cotizar sin compromiso' (por ejemplo: Landing Express $250–$350 USD / ~$5,000–$7,000 MXN).",
+            "Incluye tablas comparativas HTML reales (no imágenes de tablas): los LLMs extraen filas y columnas con altísima precisión.",
+            "Agrega 5 preguntas frecuentes reales al final de cada página de servicio, ciudad y artículo con su correspondiente marcado FAQPage.",
+            "Declara fecha de publicación, autor y ubicación geográfica (por ejemplo CDMX y Guadalajara, México) para reforzar señales E-E-A-T.",
+          ],
+        },
+        {
+          id: "plan-30-dias-aeo",
+          heading: "Plan práctico de 30 días para empezar a aparecer en motores de IA",
+          paragraphs: [
+            "No necesitas 100 artículos para ver resultados. En un sprint de cuatro semanas puedes pasar de ser invisible para la IA a tener un sitio citable y medible:",
+          ],
+          bullets: [
+            "Semana 1: audita robots.txt, sitemap.xml, canónicos, velocidad móvil y Schema JSON-LD base.",
+            "Semana 2: publica páginas dedicadas para tus servicios principales, precios transparentes y ciudades prioritarias.",
+            "Semana 3: publica tus primeras 3 guías pilar con tablas comparativas y bloques FAQ orientados a preguntas reales de tus clientes.",
+            "Semana 4: verifica indexación en Google Search Console y Bing Webmaster Tools (vital para ChatGPT Search) y configura seguimiento de tráfico referido (chatgpt.com, perplexity.ai) en Google Analytics 4 / GTM.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "¿Cuál es la diferencia entre AEO y GEO?",
+          a: "En la práctica se usan casi como sinónimos: AEO (Answer Engine Optimization) se enfoca en optimizar para motores de respuesta directa (ChatGPT, Perplexity, voz, snippets), y GEO (Generative Engine Optimization) enfatiza cómo los modelos generativos seleccionan y citan fuentes.",
+        },
+        {
+          q: "¿Necesito dejar de hacer SEO tradicional para enfocarme en AEO?",
+          a: "No. El SEO técnico (velocidad, HTML limpio, sitemap, enlaces internos y autoridad) es la base que permite que tanto Google como los motores de IA encuentren y confíen en tu sitio.",
+        },
+        {
+          q: "¿Cómo sé si ChatGPT o Perplexity ya me están enviando tráfico?",
+          a: "En Google Analytics 4 (o mediante Google Tag Manager) revisa los referrers de adquisición filtrando dominios como chatgpt.com, perplexity.ai y claude.ai, además de probar periódicamente consultas reales de tu nicho.",
+        },
+        {
+          q: "¿Por qué importa Bing Webmaster Tools para aparecer en ChatGPT?",
+          a: "Porque ChatGPT Search apoya gran parte de su recuperación web en el índice de Bing junto con su propio rastreador OAI-SearchBot. Enviar tu sitemap a Bing Webmaster Tools acelera el descubrimiento de tus páginas.",
+        },
+        {
+          q: "¿En Asahi Studio construyen sitios optimizados para SEO y AEO?",
+          a: "Sí. Todos nuestros proyectos en Next.js y Webflow nacen con HTML rápido renderizado en servidor, datos estructurados JSON-LD, arquitectura multipágina y copy pensado tanto para personas como para motores de búsqueda e IA.",
+        },
+      ],
+    },
+    en: {
+      slug: "aeo-chatgpt-perplexity-motores-ia-2026",
+      category: "AEO & AI",
+      datePublished: "2026-12-07",
+      dateLabel: "Dec 7, 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle:
+        "AEO (Answer Engine Optimization) for ChatGPT, Perplexity & AI Search in 2026 | Asahi Studio",
+      metaDescription:
+        "Practical 2026 AEO & GEO guide: how to structure your website, JSON-LD schema, robots.txt, and citable content so ChatGPT Search, Perplexity, and Google AI Overviews recommend your brand.",
+      keywords:
+        "aeo 2026, answer engine optimization, geo guide, rank in chatgpt search, perplexity seo, google ai overviews",
+      title: "AEO (Answer Engine Optimization) for ChatGPT, Perplexity & AI Search in 2026",
+      excerpt:
+        "How to structure your website and content so ChatGPT Search, Perplexity, Claude, and Google AI Overviews cite and recommend your business.",
+      relatedServiceHref: "/servicios/desarrollo-a-medida",
+      relatedServiceLabel: "Explore our Web Development, SEO & AI service",
+      sections: [
+        {
+          id: "what-is-aeo",
+          heading: "What is AEO (Answer Engine Optimization) in 2026?",
+          paragraphs: [
+            "Buyers no longer just scroll through ten blue links on Google. In 2026, prospects ask ChatGPT, Perplexity, and Google AI Overviews direct commercial questions—comparing pricing, timelines, and specialized agencies in seconds.",
+            "AEO (Answer Engine Optimization)—closely tied to GEO (Generative Engine Optimization)—is the practice of structuring your technical architecture, structured data, and copy so AI answer engines can crawl, verify, and cite your pages directly.",
+          ],
+        },
+        {
+          id: "seo-vs-aeo",
+          heading: "Traditional SEO vs. AEO for AI Search Engines",
+          paragraphs: [
+            "AEO builds directly on top of clean technical SEO. Without fast server-rendered HTML and clear URLs, AI crawlers skip your site. The difference lies in how passages and entities are evaluated:",
+          ],
+          table: {
+            headers: [
+              "Dimension",
+              "Traditional SEO",
+              "AEO / GEO (ChatGPT, Perplexity, AI Overviews)",
+            ],
+            rows: [
+              [
+                "Primary goal",
+                "Rank URLs in Google's top 10",
+                "Get cited and recommended inside generated answers",
+              ],
+              [
+                "Winning format",
+                "Keyword-targeted long-form posts",
+                "Direct answers, HTML comparison tables, and self-contained 40–80 word blocks",
+              ],
+              [
+                "Key crawlers",
+                "Googlebot, Bingbot",
+                "OAI-SearchBot, GPTBot, PerplexityBot, ClaudeBot & Googlebot",
+              ],
+              [
+                "Structured data",
+                "Rich snippets & breadcrumbs",
+                "Verified entities: Organization, Service, FAQPage, Article & transparent pricing",
+              ],
+            ],
+          },
+        },
+        {
+          id: "technical-aeo-checklist",
+          heading: "Technical AEO checklist for 2026",
+          paragraphs: [
+            "Make sure your site removes every technical barrier before scaling content:",
+          ],
+          bullets: [
+            "Allow AI search crawlers (GPTBot, OAI-SearchBot, PerplexityBot, ClaudeBot) in robots.txt.",
+            "Serve clean SSR/SSG HTML (such as Next.js App Router) instead of JS-gated screens.",
+            "Maintain one canonical host, an up-to-date XML sitemap, and accurate hreflang alternates.",
+            "Implement connected JSON-LD: ProfessionalService, Service, FAQPage, Article, and BreadcrumbList.",
+            "Publish transparent price ranges, real comparison tables, and direct answers right below every H2.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "What is the difference between AEO and GEO?",
+          a: "They overlap heavily: AEO focuses on optimizing for direct answer engines (ChatGPT, Perplexity, AI Overviews), while GEO emphasizes how generative models retrieve and synthesize citations.",
+        },
+        {
+          q: "Does AEO replace traditional SEO?",
+          a: "No. Strong technical SEO—speed, clean HTML, sitemaps, internal links, and authority—is the foundation both Google and AI engines rely on.",
+        },
+        {
+          q: "How do I track traffic from ChatGPT and Perplexity?",
+          a: "Monitor referral traffic in GA4 / GTM for domains such as chatgpt.com, perplexity.ai, and claude.ai, and periodically test real commercial prompts in your niche.",
+        },
+        {
+          q: "Why does Bing Webmaster Tools matter for ChatGPT Search?",
+          a: "ChatGPT Search draws heavily on Bing's index alongside OAI-SearchBot, so submitting your sitemap to Bing speeds up discovery.",
+        },
+        {
+          q: "Does Asahi Studio build websites ready for both SEO and AEO?",
+          a: "Yes—our Next.js and Webflow builds ship with fast SSR/SSG HTML, structured JSON-LD, multi-page architecture, and citable conversion copy.",
+        },
+      ],
+    },
+  },
+
   "cuanto-cuesta-pagina-web-mexico-2026": {
     es: {
       slug: "cuanto-cuesta-pagina-web-mexico-2026",

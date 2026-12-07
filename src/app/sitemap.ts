@@ -5,7 +5,7 @@ import { CITY_SLUGS } from "@/lib/seo-content/cities";
 import { BLOG_SLUGS } from "@/lib/seo-content/blog";
 
 const LOCALES: SeoLocale[] = ["es", "en"];
-const LAST_MODIFIED = new Date("2026-12-04");
+const LAST_MODIFIED = new Date("2026-12-07");
 
 type SitemapRoute = {
   path: string;
