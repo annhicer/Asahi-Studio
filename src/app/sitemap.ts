@@ -2,37 +2,57 @@ import type { MetadataRoute } from "next";
 import { SITE_URL, type SeoLocale } from "@/lib/seo";
 import { SERVICE_SLUGS } from "@/lib/seo-content/services";
 import { CITY_SLUGS } from "@/lib/seo-content/cities";
-import { BLOG_SLUGS } from "@/lib/seo-content/blog";
+import { getAllBlogPosts } from "@/lib/seo-content/blog";
 
 const LOCALES: SeoLocale[] = ["es", "en"];
-const LAST_MODIFIED = new Date("2026-12-07");
+const SITE_FALLBACK_DATE = new Date("2026-12-04");
 
 type SitemapRoute = {
   path: string;
   changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
   priority: number;
+  lastModified: Date;
 };
 
 function buildRoutes(): SitemapRoute[] {
+  const posts = getAllBlogPosts("es");
+  const latestBlogDate = posts.reduce((latest, post) => {
+    const d = new Date(post.datePublished);
+    return d > latest ? d : latest;
+  }, SITE_FALLBACK_DATE);
+
   return [
-    { path: "", changeFrequency: "weekly", priority: 1.0 },
-    { path: "/precios", changeFrequency: "weekly", priority: 0.9 },
-    { path: "/contacto", changeFrequency: "monthly", priority: 0.8 },
-    { path: "/blog", changeFrequency: "weekly", priority: 0.85 },
+    { path: "", changeFrequency: "weekly", priority: 1.0, lastModified: latestBlogDate },
+    {
+      path: "/precios",
+      changeFrequency: "weekly",
+      priority: 0.9,
+      lastModified: SITE_FALLBACK_DATE,
+    },
+    {
+      path: "/contacto",
+      changeFrequency: "monthly",
+      priority: 0.8,
+      lastModified: SITE_FALLBACK_DATE,
+    },
+    { path: "/blog", changeFrequency: "weekly", priority: 0.85, lastModified: latestBlogDate },
     ...SERVICE_SLUGS.map((slug) => ({
       path: `/servicios/${slug}`,
       changeFrequency: "weekly" as const,
       priority: 0.9,
+      lastModified: SITE_FALLBACK_DATE,
     })),
     ...CITY_SLUGS.map((slug) => ({
       path: `/diseno-web/${slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      lastModified: SITE_FALLBACK_DATE,
     })),
-    ...BLOG_SLUGS.map((slug) => ({
-      path: `/blog/${slug}`,
+    ...posts.map((post) => ({
+      path: `/blog/${post.slug}`,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      lastModified: new Date(post.datePublished),
     })),
   ];
 }
@@ -48,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     for (const locale of LOCALES) {
       entries.push({
         url: locale === "es" ? esUrl : enUrl,
-        lastModified: LAST_MODIFIED,
+        lastModified: route.lastModified,
         changeFrequency: route.changeFrequency,
         priority: locale === "es" ? route.priority : Number((route.priority * 0.95).toFixed(2)),
         alternates: {
