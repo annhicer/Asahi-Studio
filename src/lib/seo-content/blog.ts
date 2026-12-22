@@ -1,6 +1,8 @@
 import type { FaqItem, SeoLocale } from "@/lib/seo";
 
 export type BlogSlug =
+  | "tienda-en-linea-mexico-shopify-vs-desarrollo-a-medida"
+  | "tendencias-diseno-web-2027"
   | "mejores-agencias-web-mexico-2026"
   | "aeo-chatgpt-perplexity-motores-ia-2026"
   | "cuanto-cuesta-pagina-web-mexico-2026"
@@ -36,6 +38,8 @@ export type BlogPost = {
 };
 
 export const BLOG_SLUGS: BlogSlug[] = [
+  "tienda-en-linea-mexico-shopify-vs-desarrollo-a-medida",
+  "tendencias-diseno-web-2027",
   "mejores-agencias-web-mexico-2026",
   "aeo-chatgpt-perplexity-motores-ia-2026",
   "cuanto-cuesta-pagina-web-mexico-2026",
@@ -61,6 +65,463 @@ export function estimateReadingMinutes(post: BlogPost): number {
 }
 
 const BLOG_DATA: Record<BlogSlug, Record<SeoLocale, BlogPost>> = {
+  "tienda-en-linea-mexico-shopify-vs-desarrollo-a-medida": {
+    es: {
+      slug: "tienda-en-linea-mexico-shopify-vs-desarrollo-a-medida",
+      category: "E-commerce",
+      datePublished: "2026-12-22",
+      dateLabel: "22 dic 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle:
+        "Tienda en Línea en México: Shopify vs. Desarrollo a Medida (Next.js) | Asahi Studio",
+      metaDescription:
+        "Comparativa real para crear tu tienda en línea en México: Shopify vs. desarrollo a medida en Next.js vs. WooCommerce. Costos en MXN/USD, pagos con Mercado Pago y Stripe, envíos y SEO.",
+      keywords:
+        "tienda en línea méxico, shopify vs desarrollo a medida, crear tienda online méxico, ecommerce méxico 2026, shopify méxico costos, tienda next.js",
+      title: "Tienda en línea en México: Shopify vs. desarrollo a medida (cuál conviene más)",
+      excerpt:
+        "Comparativa práctica de costos, pasarelas de pago mexicanas, velocidad móvil, SEO y escalabilidad para elegir la plataforma correcta para tu e-commerce.",
+      relatedServiceHref: "/servicios/tiendas-en-linea",
+      relatedServiceLabel: "Ver nuestro servicio de Tiendas en Línea",
+      sections: [
+        {
+          id: "el-dilema-del-ecommerce-en-mexico",
+          heading: "Por qué elegir mal tu plataforma de e-commerce te cuesta ventas cada mes",
+          paragraphs: [
+            "Abrir una tienda en línea en México ya no es solo subir fotos de productos a un catálogo. En 2026–2027 más del 75% de las compras digitales ocurren desde celular, los compradores comparan envío, meses sin intereses y tiempos de entrega en segundos, y un checkout lento o confuso provoca tasas de abandono superiores al 70%.",
+            "Elegir entre Shopify, un desarrollo a medida en Next.js o soluciones heredadas como WooCommerce define tu velocidad de carga, tus costos fijos mensuales y qué tan fácil te resultará escalar campañas en Meta Ads, Google Shopping y SEO orgánico.",
+          ],
+        },
+        {
+          id: "comparativa-shopify-vs-nextjs-vs-woocommerce",
+          heading: "Comparativa real: Shopify vs. Next.js a medida vs. WooCommerce en México",
+          paragraphs: [
+            "Antes de tomar una decisión técnica, revisa cómo se comporta cada plataforma en los puntos críticos de una operación en México:",
+          ],
+          table: {
+            headers: [
+              "Criterio",
+              "Shopify",
+              "Desarrollo a medida (Next.js)",
+              "WooCommerce (WordPress)",
+            ],
+            rows: [
+              [
+                "Velocidad de salida",
+                "Muy rápida (14–21 días)",
+                "Media (20–30+ días)",
+                "Media (15–25 días)",
+              ],
+              [
+                "Renta mensual fija",
+                "Desde ~$29–$39 USD/mes + apps",
+                "Hosting muy bajo (Vercel/Supabase) sin comisiones de plataforma",
+                "Hosting administrado + plugins de pago",
+              ],
+              [
+                "Pagos en México",
+                "Shopify Payments, Stripe, Mercado Pago, PayPal, OXXO/SPEI",
+                "Stripe, Mercado Pago, Conekta, SPEI y reglas custom",
+                "Plugins de Stripe / Mercado Pago (mantenimiento manual)",
+              ],
+              [
+                "Velocidad móvil y Core Web Vitals",
+                "Muy buena si el tema está limpio",
+                "Excelente (95+ PageSpeed nativo)",
+                "Variable; suele degradarse al sumar plugins",
+              ],
+              [
+                "SEO y control técnico",
+                "Bueno (con algunas URLs fijas como /products/)",
+                "Control total de URLs, Schema Product, blog y AEO",
+                "Bueno con plugins, pero más pesado",
+              ],
+              [
+                "Ideal para",
+                "80% de marcas D2C y retail físico que quieren vender rápido",
+                "Catálogos B2B, suscripciones, reglas complejas o headless",
+                "Solo si ya tienes infraestructura WordPress mantenida",
+              ],
+            ],
+          },
+        },
+        {
+          id: "cuando-elegir-shopify",
+          heading: "Cuándo Shopify es la mejor decisión para tu negocio en México",
+          paragraphs: [
+            "Para la mayoría de las marcas de moda, belleza, suplementos, alimentos, joyería o retail en México, Shopify es el camino más rentable. Su checkout es uno de los que mejor convierten en el mundo y te evita reinventar la rueda en inventario, devoluciones, cupones y correos transaccionales.",
+          ],
+          bullets: [
+            "Integración directa con paqueterías mexicanas vía Skydropx, Envia o tarifas locales configurables.",
+            "Sincronización sencilla con Instagram Shopping, TikTok Shop y Google Merchant Center.",
+            "Ecosistema maduro para recuperación de carritos abandonados por correo y WhatsApp.",
+            "Tu equipo puede administrar productos, pedidos y promociones sin depender de programadores.",
+          ],
+        },
+        {
+          id: "cuando-elegir-desarrollo-a-medida",
+          heading: "Cuándo conviene un desarrollo a medida en Next.js (o Headless)",
+          paragraphs: [
+            "Un desarrollo a medida en Next.js (o arquitectura headless conectada a Stripe, Supabase o Shopify Storefront API) brilla cuando tu modelo de negocio no cabe en una tienda estándar:",
+          ],
+          bullets: [
+            "Ventas B2B con precios por volumen, listas diferenciadas por cliente o cotizadores dinámicos.",
+            "Configuradores de producto a medida, membresías recurrentes o productos digitales con portal privado.",
+            "Requerimiento estricto de velocidad extrema (95+ en PageSpeed) y arquitectura SEO/AEO 100% personalizada.",
+            "Integraciones profundas con ERP, CRM, automatizaciones en n8n/Make o asistentes de compra con IA.",
+          ],
+        },
+        {
+          id: "pagos-envios-y-conversion-mexico",
+          heading: "Los 4 detalles que más aumentan ventas en tiendas mexicanas",
+          paragraphs: [
+            "Sin importar si eliges Shopify o Next.js, en México hay cuatro palancas que elevan inmediatamente tu tasa de conversión:",
+          ],
+          bullets: [
+            "1. Ofrecer al menos 3 métodos de pago: tarjeta con meses sin intereses (Stripe / Mercado Pago), transferencia SPEI o pago en efectivo OXXO para compradores sin tarjeta de crédito.",
+            "2. Transparencia total de envío antes del checkout: mostrar costo y días estimados desde la ficha del producto evita sorpresas que disparan el abandono.",
+            "3. Fichas de producto diseñadas para celular: fotos WebP rápidas, guía de tallas o especificaciones claras, reseñas reales y botón de compra siempre accesible.",
+            "4. Recuperación automática de carritos: un recordatorio oportuno por email o WhatsApp recupera entre el 10% y el 20% de las ventas perdidas.",
+          ],
+        },
+        {
+          id: "cuanto-cuesta-lanzar-con-asahi",
+          heading: "Cuánto cuesta lanzar tu tienda en línea con Asahi Studio",
+          paragraphs: [
+            "En Asahi Studio construimos tanto tiendas en Shopify listas para escalar como storefronts y catálogos a medida en Next.js. Nuestros proyectos de e-commerce parten desde $500–$750+ USD (~$10,000–$15,000+ MXN) con diseño personalizado, pasarelas mexicanas configuradas, SEO técnico por producto y medición de embudo en Google Analytics 4 y Meta.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "¿Qué plataforma es mejor para abrir una tienda en línea en México?",
+          a: "Para el 80% de las marcas D2C y comercios físicos, Shopify es la mejor opción por su velocidad de lanzamiento, checkout probado e integración con envíos y pagos en México. Si necesitas reglas B2B, suscripciones complejas o control total de SEO, Next.js a medida es superior.",
+        },
+        {
+          q: "¿Qué pasarelas de pago funcionan mejor en México?",
+          a: "La combinación más efectiva es Stripe o Shopify Payments para tarjetas y meses sin intereses, complementada con Mercado Pago (que también cubre OXXO y dinero en cuenta) y PayPal.",
+        },
+        {
+          q: "¿Cuánto cuesta crear una tienda en línea profesional en México?",
+          a: "En Asahi Studio los proyectos de tienda en línea inician alrededor de $500–$750+ USD (~$10,000–$15,000+ MXN) dependiendo del tamaño del catálogo, diseño personalizado e integraciones.",
+        },
+        {
+          q: "¿Puedo migrar mi tienda de WooCommerce o Tiendanube a Shopify o Next.js sin perder SEO?",
+          a: "Sí. Migramos el catálogo, metadatos y configuramos redirecciones 301 en todas las URLs clave para conservar tu posicionamiento en Google.",
+        },
+        {
+          q: "¿En cuánto tiempo puedo empezar a vender?",
+          a: "Una tienda profesional en Shopify o catálogo Next.js suele lanzarse en 14 a 25 días hábiles desde el kickoff.",
+        },
+      ],
+    },
+    en: {
+      slug: "tienda-en-linea-mexico-shopify-vs-desarrollo-a-medida",
+      category: "E-commerce",
+      datePublished: "2026-12-22",
+      dateLabel: "Dec 22, 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle: "Online Stores in Mexico: Shopify vs. Custom Next.js E-commerce | Asahi Studio",
+      metaDescription:
+        "Practical comparison for launching an online store in Mexico: Shopify vs. custom Next.js vs. WooCommerce. Costs, local payment gateways (Stripe, Mercado Pago, OXXO), shipping, and SEO.",
+      keywords:
+        "online store mexico, shopify vs custom nextjs ecommerce, mercado pago stripe shopify mexico",
+      title: "Online stores in Mexico: Shopify vs. custom Next.js development",
+      excerpt:
+        "A practical breakdown of costs, Mexican payment gateways, mobile speed, SEO, and scalability to pick the right e-commerce stack.",
+      relatedServiceHref: "/servicios/tiendas-en-linea",
+      relatedServiceLabel: "Explore our E-commerce service",
+      sections: [
+        {
+          id: "ecommerce-comparison-mexico",
+          heading: "Shopify vs. custom Next.js vs. WooCommerce in Mexico",
+          paragraphs: [
+            "Over 75% of e-commerce traffic in Mexico browses on mobile. Choosing the right stack directly impacts mobile checkout conversion, recurring costs, and organic Google visibility.",
+          ],
+          table: {
+            headers: ["Factor", "Shopify", "Custom Next.js", "WooCommerce"],
+            rows: [
+              [
+                "Time to launch",
+                "Fast (14–21 days)",
+                "Medium (20–30+ days)",
+                "Medium (15–25 days)",
+              ],
+              [
+                "Mexican payments",
+                "Shopify Payments, Stripe, Mercado Pago, PayPal, OXXO",
+                "Stripe, Mercado Pago, SPEI & custom flows",
+                "Plugin-based (manual upkeep)",
+              ],
+              [
+                "Mobile speed",
+                "Strong with clean theme",
+                "Top-tier (95+ native PageSpeed)",
+                "Often slowed down by plugins",
+              ],
+              [
+                "Best for",
+                "80% of D2C & retail brands",
+                "B2B catalogs, subscriptions, custom apps & headless",
+                "Legacy WordPress teams only",
+              ],
+            ],
+          },
+        },
+        {
+          id: "how-to-decide",
+          heading: "How to choose the right stack for your store",
+          paragraphs: [
+            "Pick Shopify when you want proven checkout conversion, local shipping integrations (Skydropx/Envia), and easy daily catalog management. Pick custom Next.js when you need B2B pricing tiers, custom configurators, memberships, or deep AI/ERP integrations.",
+          ],
+        },
+      ],
+      faqs: [
+        {
+          q: "Is Shopify or custom Next.js better for selling in Mexico?",
+          a: "Shopify fits most retail and D2C brands thanks to fast launch and built-in inventory/shipping tools. Custom Next.js excels for B2B catalogs, subscriptions, and bespoke checkout logic.",
+        },
+        {
+          q: "Which payment gateways work best in Mexico?",
+          a: "Stripe or Shopify Payments for cards and installments, paired with Mercado Pago (including OXXO/SPEI) and PayPal.",
+        },
+        {
+          q: "How much does an online store cost?",
+          a: "At Asahi Studio, e-commerce builds typically start around $500–$750+ USD (~$10,000–$15,000+ MXN).",
+        },
+        {
+          q: "Can you migrate an existing store without losing SEO?",
+          a: "Yes—we migrate products and map 301 redirects for all ranked URLs.",
+        },
+        {
+          q: "How long does it take to launch?",
+          a: "Typically 14 to 25 business days from kickoff.",
+        },
+      ],
+    },
+  },
+
+  "tendencias-diseno-web-2027": {
+    es: {
+      slug: "tendencias-diseno-web-2027",
+      category: "Diseño & UX",
+      datePublished: "2026-12-18",
+      dateLabel: "18 dic 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle: "Tendencias de Diseño Web para 2027: Qué Funciona y Qué Evitar | Asahi Studio",
+      metaDescription:
+        "Análisis real de las tendencias de diseño web para 2027: minimalismo expresivo, CSS nativo (scroll-driven animations y Container Queries), UX agéntica para IA, tipografía variable y accesibilidad WCAG 2.2.",
+      keywords:
+        "tendencias de diseño web 2027, diseño web 2027, tendencias ui ux 2027, css moderno 2027, ux agéntica ia, bento grid, accesibilidad wcag 2.2",
+      title:
+        "Tendencias de diseño web para 2027: lo que realmente importa para vender y posicionar",
+      excerpt:
+        "Más allá de modas pasajeras: las 6 tendencias reales que definen el diseño web en 2027 —desde minimalismo expresivo y CSS nativo hasta UX preparada para agentes de IA y WCAG 2.2.",
+      relatedServiceHref: "/servicios/diseno-web",
+      relatedServiceLabel: "Conoce nuestro servicio de Diseño Web",
+      sections: [
+        {
+          id: "panorama-2027",
+          heading: "El gran giro del diseño web en 2027: eficiencia de IA vs. criterio humano",
+          paragraphs: [
+            "El diseño web rumbo a 2027 está marcado por una tensión muy clara: por un lado, la inteligencia artificial y los estándares modernos de navegadores (Baseline) permiten producir interfaces funcionales en una fracción del tiempo; por otro, el mercado está saturado de sitios idénticos hechos con plantillas genéricas.",
+            "Como resultado, las marcas que destacan en 2027 no son las que agregan más animaciones pesadas, sino las que combinan ingeniería ligera nativa, identidad visual humana reconocible y una estructura clara que entienden tanto las personas como los motores de IA.",
+          ],
+        },
+        {
+          id: "minimalismo-expresivo-y-bento",
+          heading: "1. Minimalismo expresivo, Bento Grids y autenticidad frente a lo genérico",
+          paragraphs: [
+            "Como las herramientas de IA volvieron trivial generar páginas 'limpias pero sin alma', la respuesta en 2027 es el minimalismo expresivo: estructuras claras y escaneables —especialmente Bento Grids modulares— combinadas con paletas serenas, un solo color de acento contundente, detalles táctiles y fotografía real del equipo o producto en lugar de imágenes genéricas de stock.",
+            "Los Bento Grids se consolidan en sitios de negocio, SaaS y e-commerce porque organizan propuestas de valor complejas en tarjetas limpias que se adaptan con naturalidad a cualquier pantalla sin romper la jerarquía visual.",
+          ],
+        },
+        {
+          id: "css-nativo-sin-librerias-pesadas",
+          heading: "2. CSS nativo desplazando librerías pesadas de JavaScript",
+          paragraphs: [
+            "Uno de los cambios técnicos más importantes de 2027 ocurre debajo del capó: funciones que antes exigían librerías pesadas de JavaScript o preprocesadores ahora son nativas en los navegadores modernos, mejorando drásticamente la velocidad móvil y los Core Web Vitals.",
+          ],
+          bullets: [
+            "CSS Scroll-Driven Animations: animaciones fluidas ligadas al scroll ejecutadas de forma nativa por el navegador, sin sobrecargar el hilo principal de JS.",
+            "Container Queries y selector :has(): componentes verdaderamente responsivos que se adaptan al tamaño de su contenedor (no solo de la pantalla) y cambian según su contenido.",
+            "text-wrap: balance y tipografía fluida: adiós a los titulares partidos de forma incómoda con una sola palabra suelta en la última línea.",
+            "Anidamiento nativo, @scope y light-dark(): hojas de estilo más limpias, menos kilobytes enviados al navegador y modo claro/oscuro mucho más sencillo de mantener.",
+          ],
+        },
+        {
+          id: "tipografia-variable-editorial",
+          heading: "3. Tipografía variable y jerarquía editorial como elemento gráfico principal",
+          paragraphs: [
+            "En 2027 la tipografía deja de ser un relleno secundario para convertirse en el protagonista visual de la página. Las fuentes variables permiten ajustar peso, ancho y tamaño óptico con precisión editorial, dando personalidad de revista impresa a sitios rápidos que cargan menos archivos de fuente.",
+            "Combinar titulares grandes con amplio espacio en blanco y escalado fluido (clamp()) garantiza impacto visual en escritorio y lectura cómoda sin desbordamientos en celular.",
+          ],
+        },
+        {
+          id: "ux-agentica-y-estructura-ia",
+          heading:
+            "4. Interfaces adaptativas y diseño preparado para Agentes de IA (UX Agéntica + AEO)",
+          paragraphs: [
+            "En 2027 ya no diseñas solo para ojos humanos: diseñas también para motores de respuesta y agentes de IA (ChatGPT Search, Perplexity, Google AI Overviews) que leen, comparan y recomiendan negocios en nombre del usuario.",
+            "Esto exige HTML semántico limpio servido desde el servidor (SSR/SSG como en Next.js), jerarquía correcta H1–H3, tablas comparativas reales, precios claros, datos estructurados JSON-LD y flujos de confirmación transparentes.",
+          ],
+        },
+        {
+          id: "3d-con-criterio-y-accesibilidad",
+          heading: "5. Micro-interacciones con propósito y accesibilidad WCAG 2.2 por defecto",
+          paragraphs: [
+            "El 3D y WebGL siguen presentes en sitios premiados, pero con moderación: en lugar de cargar escenas de 3 MB que congelan un celular, se reserva para demostraciones puntuales de producto y micro-interacciones ligeras que aclaran una acción.",
+            "Al mismo tiempo, impulsada por marcos como el European Accessibility Act y estándares ADA, la accesibilidad (WCAG 2.2) pasa de ser un ajuste tardío a un requisito base desde el diseño: contraste real de colores, navegación completa por teclado, tamaños legibles y respeto automático a prefers-reduced-motion.",
+          ],
+        },
+        {
+          id: "que-adoptar-y-que-abandonar-2027",
+          heading: "Guía práctica 2027: qué adoptar, qué probar y qué dejar atrás",
+          paragraphs: [
+            "Si estás planeando lanzar o rediseñar el sitio web de tu empresa este año, usa esta matriz para invertir tu presupuesto en lo que realmente mueve métricas comerciales:",
+          ],
+          table: {
+            headers: ["Decisión", "Tendencias y prácticas en 2027", "Impacto en negocio"],
+            rows: [
+              [
+                "Adoptar ya",
+                "Minimalismo expresivo, Bento Grids, tipografía variable, CSS nativo (Container Queries, scroll-driven), accesibilidad WCAG 2.2 y HTML semántico para SEO/AEO",
+                "Mayor velocidad móvil, mejor conversión y visibilidad en Google e IA",
+              ],
+              [
+                "Probar con medida",
+                "Micro-interacciones explicativas, personalización ligera por intención y visualizadores 3D optimizados solo para productos clave",
+                "Diferenciación visual sin sacrificar tiempos de carga",
+              ],
+              [
+                "Dejar atrás",
+                "Pantallas de carga falsas largas, audio/video en autoplay, librerías JS innecesariamente pesadas y glassmorphism de bajo contraste",
+                "Evita rebote en móvil, penalizaciones en Core Web Vitals y fallos de accesibilidad",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "¿Cuál es la tendencia de diseño web más importante para negocios en 2027?",
+          a: "Combinar velocidad real (CSS nativo y HTML limpio SSR/SSG), minimalismo expresivo con personalidad propia y estructura lista para SEO y motores de IA (ChatGPT y Perplexity). Un diseño bonito que tarda en cargar o no se entiende en 5 segundos pierde clientes.",
+        },
+        {
+          q: "¿Vale la pena usar animaciones 3D en mi sitio corporativo en 2027?",
+          a: "Solo si aportan valor claro (por ejemplo, mostrar un producto físico interactivo) y están optimizadas para móvil. Para la mayoría de empresas de servicios y SaaS, las micro-interacciones ligeras y animaciones CSS nativas convierten mucho mejor.",
+        },
+        {
+          q: "¿Qué es la UX agéntica y cómo afecta a mi página web?",
+          a: "Es diseñar tu sitio para que tanto humanos como agentes de IA puedan navegarlo, extraer precios, servicios y FAQs sin ambigüedad. Requiere HTML semántico, datos estructurados JSON-LD y cero barreras innecesarias en JavaScript.",
+        },
+        {
+          q: "¿Mi sitio actual necesita un rediseño completo para cumplir con las tendencias 2027?",
+          a: "No siempre. A veces basta con optimizar Core Web Vitals, actualizar la tipografía y jerarquía visual, agregar arquitectura multipágina SEO y limpiar scripts pesados. En Asahi Studio auditamos tu sitio antes de proponer un rediseño.",
+        },
+        {
+          q: "¿En Asahi Studio aplican estos estándares modernos de 2027?",
+          a: "Sí. Construimos en Next.js y Webflow con tipografía editorial, diseño a medida sin plantillas, accesibilidad base, SEO técnico + AEO y paquetes claros desde $250 USD (~$5,000 MXN).",
+        },
+      ],
+    },
+    en: {
+      slug: "tendencias-diseno-web-2027",
+      category: "Design & UX",
+      datePublished: "2026-12-18",
+      dateLabel: "Dec 18, 2026",
+      author: "Jorge Cerna · Asahi Studio",
+      metaTitle: "Web Design Trends for 2027: What Actually Converts & Ranks | Asahi Studio",
+      metaDescription:
+        "Research-backed 2027 web design trends: expressive minimalism, native CSS (scroll-driven animations & Container Queries), agentic UX for AI, variable typography, and WCAG 2.2 accessibility.",
+      keywords:
+        "web design trends 2027, ui ux trends 2027, css scroll driven animations, agentic ux, bento grid, wcag 2.2 accessibility",
+      title: "Web design trends for 2027: what actually matters for conversion & SEO",
+      excerpt:
+        "No fluff—the 6 real shifts shaping web design in 2027, from expressive minimalism and native CSS to AI-ready agentic UX and WCAG 2.2 accessibility.",
+      relatedServiceHref: "/servicios/diseno-web",
+      relatedServiceLabel: "Explore our Web Design service",
+      sections: [
+        {
+          id: "2027-landscape",
+          heading: "The defining tension of 2027 web design: AI efficiency vs. human craft",
+          paragraphs: [
+            "Heading into 2027, web design is shaped by two opposing forces: AI-assisted workflows and mature browser standards make clean layouts faster to build than ever, while generic AI-looking sites are everywhere.",
+            "Winning brands pair lean native engineering with unmistakable human taste, calm modular layouts, and clean semantic structure built for both humans and AI answer engines.",
+          ],
+        },
+        {
+          id: "expressive-minimalism",
+          heading: "1. Expressive minimalism, Bento grids & authentic imagery",
+          paragraphs: [
+            "Sterile cookie-cutter minimalism is giving way to expressive minimalism: scannable Bento grids and calm backgrounds anchored by one confident accent color, tactile UI details, and real brand photography instead of generic stock or AI art.",
+          ],
+        },
+        {
+          id: "native-css-breakthroughs",
+          heading: "2. Native CSS replacing heavy JavaScript libraries",
+          paragraphs: [
+            "Baseline browser support now handles complex layout and motion natively, improving mobile Core Web Vitals dramatically:",
+          ],
+          bullets: [
+            "CSS Scroll-Driven Animations for smooth motion without bloated JS bundles.",
+            "Container Queries and :has() for truly modular, component-first responsive layouts.",
+            "text-wrap: balance for clean multi-line headlines and light-dark() for effortless theming.",
+          ],
+        },
+        {
+          id: "agentic-ux-and-accessibility",
+          heading: "3. Variable typography, Agentic UX & WCAG 2.2 by default",
+          paragraphs: [
+            "Oversized variable typography creates distinct editorial identity while keeping font payloads small. Meanwhile, websites are now built for both humans and AI agents—meaning clean SSR/SSG HTML, transparent pricing, JSON-LD schema, and WCAG 2.2 accessibility baked in from the wireframe stage.",
+          ],
+          table: {
+            headers: ["Action", "2027 Practices", "Business Impact"],
+            rows: [
+              [
+                "Adopt now",
+                "Expressive minimalism, Bento grids, variable type, native CSS, WCAG 2.2, semantic HTML for SEO/AEO",
+                "Faster mobile loads, stronger brand recall, higher Google & AI visibility",
+              ],
+              [
+                "Test selectively",
+                "Purposeful micro-interactions and lightweight 3D product visualizers",
+                "Visual polish without hurting Core Web Vitals",
+              ],
+              [
+                "Skip",
+                "Slow fake preloaders, autoplay media, heavy JS animation bundles, low-contrast glass panels",
+                "Prevents mobile bounce and accessibility failures",
+              ],
+            ],
+          },
+        },
+      ],
+      faqs: [
+        {
+          q: "What is the biggest web design trend for businesses in 2027?",
+          a: "Combining native browser speed, expressive human-led minimalism, and clean semantic structure that ranks in both Google Search and AI engines like ChatGPT and Perplexity.",
+        },
+        {
+          q: "Should business websites use heavy 3D scenes in 2027?",
+          a: "Only in targeted doses—such as interactive product previews—where they add clarity without bloating mobile load times.",
+        },
+        {
+          q: "What is agentic UX?",
+          a: "Designing clear semantic HTML, structured data, and transparent information so AI agents and answer engines can accurately read and recommend your site.",
+        },
+        {
+          q: "Why is WCAG 2.2 accessibility a top trend for 2027?",
+          a: "Tightening legal mandates (such as the European Accessibility Act and ADA standards) plus better overall usability make accessibility a baseline requirement from day one.",
+        },
+        {
+          q: "Does Asahi Studio build sites aligned with 2027 standards?",
+          a: "Yes—our Next.js and Webflow builds ship with custom editorial typography, fast Core Web Vitals, technical SEO/AEO, and transparent pricing from $250 USD.",
+        },
+      ],
+    },
+  },
+
   "mejores-agencias-web-mexico-2026": {
     es: {
       slug: "mejores-agencias-web-mexico-2026",
